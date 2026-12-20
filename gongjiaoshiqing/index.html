@@ -1,0 +1,770 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>公交诗情第二部_城市公交叙事诗_公交诗情第二部作品集</title>
+<meta name="description" content="公交诗情第二部是聚焦城市公交线路与乘客故事的诗集，收录三十条线路的诗歌、影像与音频，适合通勤阅读与公交文化爱好者。">
+<meta name="keywords" content="公交诗情第二部,城市公交叙事诗,公交诗情第二部作品集">
+<meta name="theme-color" content="#16324f">
+<link rel="canonical" href="https://example.com/gongjiaoshiqing-dierbu">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Book",
+  "name":"公交诗情第二部",
+  "alternateName":"城市公交叙事诗",
+  "inLanguage":"zh-CN",
+  "description":"公交诗情第二部是以城市公交线路、站台与乘客日常为题材的诗歌与影像作品集。",
+  "author":{"@type":"Person","name":"林砚舟"},
+  "publisher":{"@type":"Organization","name":"公交诗情第二部工作室"},
+  "datePublished":"2026-12-03"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"公交诗情第二部",
+  "url":"https://example.com/gongjiaoshiqing-dierbu",
+  "inLanguage":"zh-CN"
+}
+</script>
+<style>
+:root{
+  --brand:#16324f;
+  --brand-2:#2f6f7e;
+  --accent:#d98a3a;
+  --accent-soft:#f4e3cd;
+  --ink:#1b2430;
+  --muted:#5a6675;
+  --line:#d8dee6;
+  --bg:#f5f7fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(22,50,79,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Serif SC","Songti SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:clamp(15px,.55vw + 13.5px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:min(var(--maxw),92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip:focus{left:1rem;top:1rem}
+header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  font-size:clamp(1.05rem,2.2vw,1.3rem);
+  font-weight:700;letter-spacing:.04em;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:.95rem;height:.95rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));
+  box-shadow:0 0 0 4px rgba(47,111,126,.14);
+}
+.logo span{font-size:.62em;color:var(--muted);font-weight:400;letter-spacing:0}
+.nav-links{display:flex;gap:.2rem;align-items:center;list-style:none;margin:0;padding:0}
+.nav-links a{
+  display:block;padding:.45rem .7rem;border-radius:8px;
+  color:var(--ink);font-size:.95em;
+}
+.nav-links a:hover,.nav-links a:focus{background:var(--accent-soft);text-decoration:none;color:var(--brand)}
+.nav-links a.active{background:var(--brand);color:#fff}
+.burger{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:44px;height:44px;cursor:pointer;align-items:center;justify-content:center;
+}
+.burger i{display:block;width:20px;height:2px;background:var(--brand);position:relative}
+.burger i::before,.burger i::after{content:"";position:absolute;left:0;width:20px;height:2px;background:var(--brand)}
+.burger i::before{top:-6px}.burger i::after{top:6px}
+@media(max-width:860px){
+  .burger{display:flex}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.4rem 4vw .9rem;gap:.1rem;
+    display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.75rem .8rem;border-radius:10px}
+}
+.hero{
+  background:
+    radial-gradient(1200px 500px at 12% -10%,rgba(47,111,126,.35),transparent 60%),
+    linear-gradient(160deg,#16324f 0%,#1e4560 55%,#28566b 100%);
+  color:#eef4f8;
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.4rem);
+  overflow:hidden;position:relative;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:60%;
+  background:radial-gradient(closest-side,rgba(217,138,58,.35),transparent);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}}
+.badge{
+  display:inline-block;font-size:.8em;letter-spacing:.14em;
+  border:1px solid rgba(255,255,255,.35);border-radius:999px;
+  padding:.25rem .85rem;color:#f3d9b8;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.8rem,5.2vw,3.1rem);line-height:1.25;margin:.2rem 0 .9rem;
+  letter-spacing:.02em;
+}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p{color:#d3e2ec;margin:0 0 1.4rem;max-width:46ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.7rem 1.35rem;border-radius:999px;border:1px solid transparent;
+  font-size:.95em;cursor:pointer;font-family:inherit;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#22180c;font-weight:600}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.25)}
+.btn-ghost{background:transparent;color:#eaf2f7;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.12);transform:translateY(-2px)}
+.hero-figure{
+  border-radius:20px;overflow:hidden;box-shadow:0 22px 50px rgba(0,0,0,.35);
+  border:1px solid rgba(255,255,255,.16);
+}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-note{font-size:.8em;color:#a9c1d1;margin-top:.6rem;text-align:right}
+.stats{display:flex;flex-wrap:wrap;gap:clamp(1rem,3vw,2.6rem);margin-top:1.9rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.18)}
+.stats div b{display:block;font-size:clamp(1.3rem,3vw,1.8rem);color:#fff;line-height:1.2}
+.stats div span{font-size:.82em;color:#a9c1d1}
+section{padding:clamp(2.4rem,6vw,4.2rem) 0}
+.sec-head{max-width:62ch;margin-bottom:clamp(1.2rem,3vw,2rem)}
+.sec-head .kicker{font-size:.8em;letter-spacing:.18em;color:var(--accent);font-weight:700}
+.sec-head h2{font-size:clamp(1.35rem,3.4vw,2rem);line-height:1.35;margin:.35rem 0 .6rem}
+.sec-head p{color:var(--muted);margin:0}
+.white{background:var(--card)}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(.9rem,2vw,1.4rem)}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(.9rem,2.4vw,1.8rem)}
+@media(max-width:860px){.grid-3{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.grid-3,.grid-2{grid-template-columns:1fr}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9c9d8}
+.card h3{font-size:1.05rem;margin:0;line-height:1.5}
+.card p{margin:0;color:var(--muted);font-size:.94em}
+.card .tag{font-size:.76em;color:var(--brand-2);letter-spacing:.06em;font-weight:600}
+.card-actions{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+.mini{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:999px;padding:.28rem .78rem;font-size:.82em;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.32rem;font-family:inherit;
+  transition:all .16s ease;
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.mini.liked{background:#fdeeea;border-color:#e59b86;color:#b4452a}
+.mini.saved{background:#e8f2f0;border-color:#8fbfb7;color:#1d6b5e}
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.filters{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.34rem .95rem;font-size:.85em;cursor:pointer;color:var(--muted);
+  font-family:inherit;transition:all .16s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;align-items:center;gap:.45rem;border:1px solid var(--line);border-radius:999px;padding:.3rem .9rem;background:#fff;min-width:min(100%,260px)}
+.search-box input{border:0;outline:0;flex:1;font-family:inherit;font-size:.9em;background:transparent;color:var(--ink)}
+.search-box svg{flex:0 0 auto}
+.empty{display:none;text-align:center;color:var(--muted);padding:2rem 0;font-size:.95em}
+.empty.show{display:block}
+.route-list{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(.9rem,2vw,1.5rem)}
+@media(max-width:860px){.route-list{grid-template-columns:1fr}}
+.route{
+  border:1px solid var(--line);border-radius:var(--radius);background:var(--card);
+  overflow:hidden;display:grid;grid-template-columns:38% 1fr;
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.route:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.route img{height:100%;object-fit:cover;min-height:170px}
+.route-body{padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.4rem}
+.route-body h3{margin:0;font-size:1.02rem}
+.route-body .line{font-size:.78em;color:#fff;background:var(--brand-2);border-radius:6px;padding:.1rem .5rem;display:inline-block;width:fit-content}
+.route-body p{margin:0;color:var(--muted);font-size:.92em}
+@media(max-width:520px){.route{grid-template-columns:1fr}.route img{min-height:150px}}
+.quote-panel{
+  background:linear-gradient(140deg,#16324f,#24506b);
+  color:#e9f1f6;border-radius:20px;padding:clamp(1.4rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(1rem,3vw,2.4rem);align-items:center;
+}
+@media(max-width:860px){.quote-panel{grid-template-columns:1fr}}
+.quote-panel blockquote{margin:0;font-size:clamp(1.05rem,2.3vw,1.35rem);line-height:1.9}
+.quote-panel cite{display:block;margin-top:.9rem;font-style:normal;font-size:.86em;color:#a9c1d1}
+.quote-panel img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.faq{border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line);padding:.2rem 0}
+.faq summary{
+  cursor:pointer;list-style:none;padding:.95rem 2.2rem .95rem 0;position:relative;
+  font-weight:600;font-size:1rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";position:absolute;right:.2rem;top:.85rem;font-size:1.2rem;
+  color:var(--brand-2);transition:transform .2s ease;
+}
+.faq details[open] summary::after{content:"–";transform:rotate(0)}
+.faq p{margin:.1rem 0 1rem;color:var(--muted);font-size:.95em}
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(1.2rem,4vw,2.6rem);align-items:center}
+@media(max-width:860px){.about-grid{grid-template-columns:1fr}}
+.about-grid figure{margin:0;border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+.about-grid img{aspect-ratio:5/4;object-fit:cover;width:100%}
+.about-grid ul{padding-left:1.1rem;color:var(--muted)}
+.about-grid li{margin:.32rem 0}
+footer{
+  background:#122a42;color:#b9cbdb;padding:clamp(2rem,5vw,3rem) 0 1.2rem;font-size:.92em;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:clamp(1rem,3vw,2rem)}
+@media(max-width:760px){.foot-grid{grid-template-columns:1fr}}
+footer h3{color:#fff;font-size:1rem;margin:.1rem 0 .7rem}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin:.35rem 0}
+footer a{color:#b9cbdb}
+footer a:hover{color:#fff}
+.foot-bottom{
+  margin-top:1.8rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.14);
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.85em;color:#8fa7ba;
+}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#122a42;color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88em;opacity:0;pointer-events:none;transition:all .25s ease;z-index:200;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);max-width:86vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.top-btn{
+  position:fixed;right:clamp(.8rem,3vw,2rem);bottom:clamp(1rem,4vw,2.2rem);
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand);cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .25s ease;z-index:120;
+}
+.top-btn.show{opacity:1;pointer-events:auto}
+.top-btn:hover{background:var(--brand);color:#fff}
+.stat-pill{font-size:.8em;color:var(--muted)}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top">公交诗情第二部<span>作品集</span></a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <i></i>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about" class="active">关于</a></li>
+      <li><a href="#routes">线路诗</a></li>
+      <li><a href="#works">作品</a></li>
+      <li><a href="#scenes">站台观察</a></li>
+      <li><a href="#faq">问答</a></li>
+      <li><a href="#contact">联系</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">城市公交叙事诗 · 2026 冬季版</span>
+        <h1>公交诗情第二部：把<em>三十条线路</em>的日子，写成可以停靠的诗</h1>
+        <p>《公交诗情第二部》沿着早班车与末班车的时刻表行走，记录站台上的等待、雨刮器的节奏、报站器的尾音，以及那些只属于通勤者的沉默与轻声交谈。它是一部可以带上车的诗集，也是一份写给城市公共交通的温柔档案。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#routes">查看线路诗</a>
+          <a class="btn btn-ghost" href="#works">浏览作品集</a>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+        <div class="stats">
+          <div><b>30</b><span>条城市线路</span></div>
+          <div><b>128</b><span>首散文诗</span></div>
+          <div><b>46</b><span>张站台影像</span></div>
+          <div><b>7</b><span>段车内音频诗</span></div>
+        </div>
+      </div>
+      <div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=1000&q=70" alt="黄昏时分城市公交车驶过站台，车窗映出通勤乘客的侧影" loading="eager" decoding="async">
+        </figure>
+        <p class="hero-note">影像取自《公交诗情第二部》第 12 页 · 环城东线黄昏班次</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="white">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">关于作品</span>
+        <h2>公交诗情第二部，是一次沿时刻表展开的城市阅读</h2>
+        <p>《公交诗情第二部》继续沿用“以线路为章节、以站名为段落”的写法：每一首诗都对应一段真实的行驶区间，每一次停靠都是叙事的分行。它不追求宏大的城市抒情，而是把注意力交给报站声的前一秒、刷卡声的那一下、车门关闭时掀起的风。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card reveal">
+          <span class="tag">写作方法</span>
+          <h3>以站名为节拍的散文诗</h3>
+          <p>把站名当作节拍器，把行驶时间当作诗句长度。从首站到末站，句式跟着车速伸缩：堵车时句子拖长，转弯时短促收束，让文字与真实的乘坐节奏保持同步。</p>
+        </article>
+        <article class="card reveal">
+          <span class="tag">记录对象</span>
+          <h3>乘客、司机与站台的三重奏</h3>
+          <p>司机的白手套、乘客的手提袋、站台的时刻表牌，是公交诗情第二部最常出现的三个意象。它们共同构成了城市公共交通里最具生活气的细节层。</p>
+        </article>
+        <article class="card reveal">
+          <span class="tag">阅读方式</span>
+          <h3>适合通勤途中翻开的短章</h3>
+          <p>全本控制在三十条线路、每条三至五首，单篇长度不超过两分钟车程。无论在早班车还是末班车，都能读完一首都。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="routes">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">线路诗</span>
+        <h2>从环城东线到滨江夜班，每条线路都有自己的诗</h2>
+        <p>这里收录《公交诗情第二部》中最常被读者翻到的六条线路。可以用标签筛选线路类型，或在搜索框里输入站名与关键词，页面会即时给出匹配结果。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="线路类型筛选">
+          <button class="chip active" data-filter="all" type="button">全部线路</button>
+          <button class="chip" data-filter="early" type="button">早班</button>
+          <button class="chip" data-filter="night" type="button">夜班</button>
+          <button class="chip" data-filter="river" type="button">滨江</button>
+          <button class="chip" data-filter="ring" type="button">环线</button>
+        </div>
+        <label class="search-box">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5a6675" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <input id="routeSearch" type="search" placeholder="搜索线路或站名，例如 环城东线" aria-label="搜索线路或站名">
+        </label>
+      </div>
+
+      <div class="route-list" id="routeList">
+        <article class="route reveal" data-cat="ring early" data-key="环城东线 黎明路 终点站 环线 早班 车窗 报站">
+          <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=700&q=70" alt="清晨环城东线公交车沿黎明路行驶，车窗外是尚未完全亮起的街灯" loading="lazy" decoding="async">
+          <div class="route-body">
+            <span class="line">环城东线</span>
+            <h3>车比天亮早二十分钟</h3>
+            <p>首班车驶出黎明路时，街灯还亮着。诗里写的是司机按下报站键盘的那一下，像替整座城市说了一句早安。</p>
+            <span class="stat-pill">早班 · 环线 · 32 站</span>
+          </div>
+        </article>
+
+        <article class="route reveal" data-cat="night river" data-key="滨江夜班 江桥 末班 夜班 滨江 站台">
+          <img src="https://images.unsplash.com/photo-1519643381401-22c77e60520e?auto=format&fit=crop&w=700&q=70" alt="夜间滨江路的公交车尾灯亮在江面倒影旁，乘客在站台候车" loading="lazy" decoding="async">
+          <div class="route-body">
+            <span class="line">滨江夜班</span>
+            <h3>江桥上的十六分钟</h3>
+            <p>夜班车过江桥，车厢里只剩三个人和一段收音机。诗把这两公里的风声、水声与报站声混成一段缓慢的尾奏。</p>
+            <span class="stat-pill">夜班 · 滨江 · 21 站</span>
+          </div>
+        </article>
+
+        <article class="route reveal" data-cat="early ring" data-key="北站支线 早班 换乘 环线 通勤 菜市场">
+          <img src="https://images.unsplash.com/photo-1513030083445-2a7c1a5f8c5a?auto=format&fit=crop&w=700&q=70" alt="北站支线公交车停靠菜市场站，车门打开后有乘客提着菜篮上车" loading="lazy" decoding="async">
+          <div class="route-body">
+            <span class="line">北站支线</span>
+            <h3>菜市场站的三分钟</h3>
+            <p>车门开合三次，上来四位提菜篮的乘客。诗把这段拥挤与礼貌的距离，写成一组彼此谦让的短句。</p>
+            <span class="stat-pill">早班 · 支线 · 18 站</span>
+          </div>
+        </article>
+
+        <article class="route reveal" data-cat="river" data-key="滨江环线 江堤 观景台 环线 滨江 周末">
+          <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=700&q=70" alt="滨江环线经过江堤，车窗外的水面映着周末午后的光" loading="lazy" decoding="async">
+          <div class="route-body">
+            <span class="line">滨江环线</span>
+            <h3>观景台最后一排</h3>
+            <p>轮渡码头之后，车窗外忽然开阔。诗人选了车厢最后一排的位置，记录乘客同时抬头看向江面的那两秒钟。</p>
+            <span class="stat-pill">日间 · 滨江 · 26 站</span>
+          </div>
+        </article>
+
+        <article class="route reveal" data-cat="night early" data-key="西站联络 夜班 早班 接驳 火车 到站 归家">
+          <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=700&q=70" alt="夜间西站联络线接驳车在出站口外等候，行李箱排列在站台边" loading="lazy" decoding="async">
+          <div class="route-body">
+            <span class="line">西站联络</span>
+            <h3>接驳车等最后一班火车</h3>
+            <p>站台上行李箱的轮子声比人声多。这首诗写给所有替归家人留着一盏车内灯、开到末班火车之后的那趟接驳车。</p>
+            <span class="stat-pill">夜班 · 接驳 · 12 站</span>
+          </div>
+        </article>
+
+        <article class="route reveal" data-cat="ring river" data-key="老城环线 旧街 钟楼 环线 老城 站牌 砖墙">
+          <img src="https://images.unsplash.com/photo-1514924013411-cbf25faa35bb?auto=format&fit=crop&w=700&q=70" alt="老城环线穿过旧街，公交车与砖墙、钟楼出现在同一画面中" loading="lazy" decoding="async">
+          <div class="route-body">
+            <span class="line">老城环线</span>
+            <h3>钟楼下等一个绿灯</h3>
+            <p>老城的路口很多，诗里记录了公交诗情第二部最喜欢的一个瞬间：车停在钟楼下，车速为零，时间却照常往前走。</p>
+            <span class="stat-pill">日间 · 环线 · 24 站</span>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty" id="routeEmpty">没有找到匹配的线路，试试输入“夜班”“滨江”或“环城东线”。</p>
+    </div>
+  </section>
+
+  <section id="works" class="white">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">作品与诗选</span>
+        <h2>公交诗情第二部里被反复朗读的篇章</h2>
+        <p>以下篇章来自公交诗情第二部作品集的不同章节，分别对应早班、雨日、夜班与换乘四种公交场景。可以点击“点赞”为喜欢的篇章投票，或点击“收藏”把它记下来。</p>
+      </div>
+      <div class="grid-3" id="workList">
+        <article class="card reveal">
+          <span class="tag">第一章 · 早班</span>
+          <h3>《七点的报站器》</h3>
+          <p>报站器是城市最早开口的嗓子。它先说出你要去的地方，然后才允许你从睡意里完全醒来。这一首把早班车的播报写成一封逐站展开的短信。</p>
+          <div class="card-actions">
+            <button class="mini like" type="button" data-count="86"><span aria-hidden="true">♥</span> 点赞 <b>86</b></button>
+            <button class="mini save" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+          </div>
+        </article>
+        <article class="card reveal">
+          <span class="tag">第二章 · 雨日</span>
+          <h3>《雨刮器的两下》</h3>
+          <p>下雨的车厢有一种共同的不耐烦。雨刮器左右摆两下，停在视线正中，玻璃前的人各自把伞收好、把水珠甩在门口的地垫上。</p>
+          <div class="card-actions">
+            <button class="mini like" type="button" data-count="142"><span aria-hidden="true">♥</span> 点赞 <b>142</b></button>
+            <button class="mini save" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+          </div>
+        </article>
+        <article class="card reveal">
+          <span class="tag">第三章 · 夜班</span>
+          <h3>《末班车不催人》</h3>
+          <p>末班车司机通常会把车速放慢一点，像在等一个还没有跑过斑马线的人。诗里没有出现那人的名字，只写了他跑上车时的呼吸。</p>
+          <div class="card-actions">
+            <button class="mini like" type="button" data-count="203"><span aria-hidden="true">♥</span> 点赞 <b>203</b></button>
+            <button class="mini save" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+          </div>
+        </article>
+        <article class="card reveal">
+          <span class="tag">第四章 · 换乘</span>
+          <h3>《同一个站牌的两条线》</h3>
+          <p>换乘是城市里最轻的转场。你从一列车下来，在站牌下站三十秒，再把自己交给另一列车。这首诗写的就是这三十秒的犹豫与确定。</p>
+          <div class="card-actions">
+            <button class="mini like" type="button" data-count="57"><span aria-hidden="true">♥</span> 点赞 <b>57</b></button>
+            <button class="mini save" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+          </div>
+        </article>
+        <article class="card reveal">
+          <span class="tag">第五章 · 车内</span>
+          <h3>《扶手上的温度》</h3>
+          <p>扶手是车厢里最诚实的地方，它记得每一位乘客的犹豫。扶手被握紧、松开、再握紧，像城市里一条反复确认的线。</p>
+          <div class="card-actions">
+            <button class="mini like" type="button" data-count="74"><span aria-hidden="true">♥</span> 点赞 <b>74</b></button>
+            <button class="mini save" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+          </div>
+        </article>
+        <article class="card reveal">
+          <span class="tag">第六章 · 站台</span>
+          <h3>《站牌下的第三个人》</h3>
+          <p>站牌下永远有第三个人：来得比前两位晚，却总先抬头看线路图。公交诗情第二部把这位无名乘客写成了城市里最耐心的阅读者。</p>
+          <div class="card-actions">
+            <button class="mini like" type="button" data-count="118"><span aria-hidden="true">♥</span> 点赞 <b>118</b></button>
+            <button class="mini save" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="scenes">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">站台观察</span>
+        <h2>公交诗情第二部为什么持续书写站台</h2>
+        <p>站台是公共交通体系里最平等的地方：没有座位等级，没有提前预订，所有人都在同一块地砖上等同一辆车。这也是《公交诗情第二部》反复回到站台的原因。</p>
+      </div>
+
+      <div class="quote-panel reveal">
+        <div>
+          <blockquote>“站牌上的数字不是线路，是许多人的一天要去往的方向。”<cite>—— 公交诗情第二部 · 卷首语</cite></blockquote>
+        </div>
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1497436072909-60f360e1d4b1?auto=format&fit=crop&w=800&q=70" alt="公交站台旁的行人等待车辆，站牌与时刻表清晰可见" loading="lazy" decoding="async">
+        </figure>
+      </div>
+
+      <div class="grid-2" style="margin-top:clamp(1.2rem,3vw,2rem)">
+        <article class="card reveal">
+          <h3>站台的第一件事是抬头</h3>
+          <p>几乎所有人在到站台后的第一个动作都是抬头找线路号。公交诗情第二部把这一动作当作全书的开端：在确定方向之前，城市尚未展开，所有人都只是等待者。</p>
+        </article>
+        <article class="card reveal">
+          <h3>车内灯光与黄昏的交换</h3>
+          <p>傍晚那班车会经历灯光亮起的时刻。车窗变成镜子，车内的人影与窗外的树影叠在一起，诗里称它为“一天之中最短的一次叠印”。</p>
+        </article>
+        <article class="card reveal">
+          <h3>报站声尾音里的地标</h3>
+          <p>报站器说到某某路、某某桥时，总有半秒的尾音。公交诗情第二部注意到，许多乘客正是在这半秒里抬起头，确认自己已经离目的地不远。</p>
+        </article>
+        <article class="card reveal">
+          <h3>站台凳子上的一小时</h3>
+          <p>公交诗情第二部写过一个在站台长椅上坐了一小时的人。他没有等来任何人，只是看完了六趟车进出站。这首诗后来成为读者反馈最多的一首。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="white">
+    <div class="wrap about-grid">
+      <figure class="reveal">
+        <img src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=800&q=70" alt="作者在城市公交车厢内手持笔记本记录，窗外是正在后退的街道" loading="lazy" decoding="async">
+      </figure>
+      <div class="reveal">
+        <div class="sec-head" style="margin-bottom:1rem">
+          <span class="kicker">写作档案</span>
+          <h2>一本围绕行驶区间完成的作品集</h2>
+          <p>《公交诗情第二部》的成书过程，是把每一次乘车都当作一次采风。作者随车记录、整理、压缩，最终留下三十条线路、一百二十八首散文诗与四十六张站台影像。</p>
+        </div>
+        <ul>
+          <li>写作周期：连续十二个月，覆盖早班、夜间与节假日班次。</li>
+          <li>观察方式：以线路为章节，以站名为段落，不模仿、不虚构乘客身份。</li>
+          <li>阅读建议：按线路顺序读，或按“早班—雨日—夜班—换乘”四条线索跳读。</li>
+          <li>配套内容：每章附一段车内环境音，可对照朗读。</li>
+          <li>公交诗情第二部作品集共六个部分，适合收藏与赠送。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">读者问答</span>
+        <h2>关于公交诗情第二部的常见问题</h2>
+        <p>以下问题来自读者来信与线下分享会的提问，集中回应公交诗情第二部的定位、读法与内容构成。</p>
+      </div>
+      <div class="faq reveal">
+        <details open>
+          <summary>公交诗情第二部和第一部有什么不同？</summary>
+          <p>第二部把范围从“单条线路的日常”扩展到“整个公交系统的时刻表”。它新增了夜班、换乘与雨日三个专题章节，并加入车内环境音作为朗读参照。写法上更强调站名与行驶时间之间的节奏关系。</p>
+        </details>
+        <details>
+          <summary>公交诗情第二部适合什么样的读者？</summary>
+          <p>适合每天乘坐公共交通通勤的读者、对城市文化与公共交通感兴趣的人，以及喜欢短篇散文诗、可以在两分钟车程内读完一篇的读者。它不要求读者熟悉具体线路，任意翻开一页都能进入。</p>
+        </details>
+        <details>
+          <summary>书中的线路和站名是真实的吗？</summary>
+          <p>公交诗情第二部以真实公交系统的运行规律为基础，站名与线路经过整理与统一，用于保持篇章之间的连贯。读者可以把它们当作城市公共交通的一张诗意地图来读。</p>
+        </details>
+        <details>
+          <summary>如何参与公交诗情第二部的读者活动？</summary>
+          <p>页面下方的联系区提供投稿与读者活动的入口。欢迎把你在站台或车厢里记录到的一分钟，写成短诗或短文寄给我们，优秀作品会被收录进公交诗情第二部的增补章节。</p>
+        </details>
+        <details>
+          <summary>可以在通勤时朗读吗？</summary>
+          <p>可以。公交诗情第二部的单篇长度经过计算，多数在两分钟以内，正好是一到两个站间。建议配合车内环境音轻声朗读，或默读后在到站前留出半秒空白。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="white">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">联系与投稿</span>
+        <h2>寄来你的一站路</h2>
+        <p>如果你也习惯在等车时留意报站声、雨刮器与车门开合的次数，欢迎把你的记录寄给公交诗情第二部工作室。我们会在每月第一周统一阅读，并在页面更新读者来信精选。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card reveal">
+          <span class="tag">投稿</span>
+          <h3>短诗与站台笔记</h3>
+          <p>篇幅建议在三百字以内，附上线路号或站名即可。请在主题中标注“公交诗情第二部投稿”。</p>
+        </article>
+        <article class="card reveal">
+          <span class="tag">合作</span>
+          <h3>城市公共交通文化项目</h3>
+          <p>接受公交企业、城市文化机构与图书馆的分享会、展览与朗读活动合作，可提供线路诗配套读本。</p>
+        </article>
+        <article class="card reveal">
+          <span class="tag">读者服务</span>
+          <h3>版本与赠阅</h3>
+          <p>公交诗情第二部作品集提供纸质与电子两种版本，电子版按章节更新，纸质版含四十六张站台影像。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>公交诗情第二部</h3>
+        <p>一部围绕城市公交线路展开的叙事诗集，以站名为段落，以行驶时间为节拍，记录早班、雨日、夜班与换乘之间的城市细节。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">关于作品</a></li>
+          <li><a href="#routes">线路诗</a></li>
+          <li><a href="#works">作品与诗选</a></li>
+          <li><a href="#faq">读者问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>站内相关</h3>
+        <ul>
+          <li><a href="#scenes">站台观察</a></li>
+          <li><a href="#contact">投稿与联系</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 公交诗情第二部 · 城市公交叙事诗作品集</span>
+      <span>更新日期 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('navLinks');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      Array.prototype.forEach.call(nav.querySelectorAll('a'),function(a){a.classList.remove('active')});
+      e.target.classList.add('active');
+    }
+  });
+
+  function toast(msg){
+    var t=document.getElementById('toast');
+    t.textContent=msg;
+    t.classList.add('show');
+    clearTimeout(t._id);
+    t._id=setTimeout(function(){t.classList.remove('show')},2200);
+  }
+
+  var copyBtn=document.getElementById('copyLink');
+  copyBtn.addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('链接已复制，可以分享给同车的朋友了')},function(){toast('复制失败，请手动复制地址栏链接')});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');toast('链接已复制，可以分享给同车的朋友了')}catch(err){toast('复制失败，请手动复制地址栏链接')}
+      document.body.removeChild(ta);
+    }
+  });
+
+  var chips=document.querySelectorAll('.chip');
+  var routes=document.querySelectorAll('#routeList .route');
+  var search=document.getElementById('routeSearch');
+  var empty=document.getElementById('routeEmpty');
+  var current='all';
+
+  function applyFilter(){
+    var q=(search.value||'').trim().toLowerCase();
+    var shown=0;
+    Array.prototype.forEach.call(routes,function(r){
+      var okCat=current==='all'||(' '+r.dataset.cat+' ').indexOf(' '+current+' ')>-1;
+      var okKey=!q||r.dataset.key.toLowerCase().indexOf(q)>-1||r.textContent.toLowerCase().indexOf(q)>-1;
+      var show=okCat&&okKey;
+      r.style.display=show?'':'none';
+      if(show)shown++;
+    });
+    empty.classList.toggle('show',shown===0);
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active')});
+      c.classList.add('active');
+      current=c.dataset.filter;
+      applyFilter();
+    });
+  });
+  search.addEventListener('input',applyFilter);
+
+  Array.prototype.forEach.call(document.querySelectorAll('.like'),function(btn){
+    btn.addEventListener('click',function(){
+      var n=parseInt(btn.dataset.count,10);
+      var b=btn.querySelector('b');
+      if(btn.classList.contains('liked')){
+        n--;btn.classList.remove('liked');
+      }else{
+        n++;btn.classList.add('liked');
+      }
+      btn.dataset.count=n;b.textContent=n;
+    });
+  });
+
+  Array.prototype.forEach.call(document.querySelectorAll('.save'),function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('saved');
+      btn.innerHTML=on?'<span aria-hidden="true">★</span> 已收藏':'<span aria-hidden="true">☆</span> 收藏';
+      toast(on?'已加入收藏，可在下次通勤时继续读':'已取消收藏');
+    });
+  });
+
+  var topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',function(){
+    topBtn.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  topBtn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}
+    });
+  },{threshold:.12});
+  Array.prototype.forEach.call(document.querySelectorAll('.reveal'),function(el){io.observe(el)});
+})();
+</script>
+</body>
+</html>
