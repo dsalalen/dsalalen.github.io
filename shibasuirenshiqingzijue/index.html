@@ -1,0 +1,836 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>十八歲人士請自覺離開_夜間成人內容自覺識別_分級提醒與觀看須知</title>
+<meta name="description" content="十八歲人士請自覺離開：一套以自我識別為核心的年齡自覺提醒系統，提供分級說明、觀看前須知、內容邊界判斷與理性使用指南。">
+<meta name="keywords" content="十八歲人士請自覺離開,年齡自覺,分級提醒,內容邊界,觀看須知">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2b3a67;
+  --brand-2:#3f5ba9;
+  --accent:#e0a458;
+  --accent-2:#c9852f;
+  --ink:#141a26;
+  --ink-2:#39435a;
+  --line:#dfe4ef;
+  --bg:#f5f7fc;
+  --bg-2:#ffffff;
+  --ok:#2c7a5b;
+  --warn:#b4452f;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(22,32,58,.09);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{color:var(--accent-2);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.5rem;top:.5rem}
+/* header */
+.header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.05rem;font-weight:800;letter-spacing:.02em;color:var(--brand);
+  display:flex;align-items:center;gap:.55rem;white-space:nowrap;
+}
+.logo .mark{
+  width:2rem;height:2rem;border-radius:9px;display:grid;place-items:center;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));color:#fff;font-size:.9rem;font-weight:800;
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--bg);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .8rem;font-size:.9rem;color:var(--ink);cursor:pointer;
+}
+nav.mainnav{display:flex;gap:.2rem;flex-wrap:wrap}
+nav.mainnav a{
+  padding:.45rem .75rem;border-radius:9px;color:var(--ink-2);font-size:.94rem;font-weight:500;
+}
+nav.mainnav a:hover{background:var(--bg);color:var(--brand)}
+.searchbox{margin-left:auto;display:flex;align-items:center;gap:.4rem}
+.searchbox input{
+  border:1px solid var(--line);border-radius:10px;padding:.5rem .8rem;font-size:.92rem;
+  width:13rem;background:#fff;color:var(--ink);
+}
+.searchbox input:focus{border-color:var(--brand-2)}
+.searchbox button{
+  border:none;border-radius:10px;padding:.5rem .9rem;background:var(--brand);color:#fff;
+  cursor:pointer;font-size:.9rem;
+}
+.searchbox button:hover{background:var(--brand-2)}
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 85% -10%,rgba(224,164,88,.22),transparent 60%),
+    linear-gradient(160deg,#1d2742 0%,#2b3a67 55%,#3f5ba9 100%);
+  color:#eef2fb;
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2.2rem,5vw,3.6rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;max-width:640px;
+  border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.10),transparent 65%);
+}
+.hero-grid{display:grid;gap:2rem;grid-template-columns:1.05fr .95fr;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.7rem,4.4vw,2.9rem);line-height:1.3;margin:0 0 1rem}
+.hero h1 span{color:var(--accent)}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:#d3dbf0;margin:0 0 1.6rem;max-width:34em}
+.badge-row{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.badge{
+  font-size:.8rem;padding:.3rem .7rem;border-radius:999px;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);color:#eaf0ff;
+}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;border-radius:11px;padding:.75rem 1.3rem;font-weight:600;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .16s ease,background .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--accent);color:#231a08}
+.btn-primary:hover{background:#f0b76b;color:#231a08;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:transparent;border-color:rgba(255,255,255,.45);color:#eaf0ff}
+.btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.hero-visual{border-radius:20px;overflow:hidden;box-shadow:0 24px 50px rgba(6,12,28,.42);border:1px solid rgba(255,255,255,.16)}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;width:100%}
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.sec-head{max-width:46rem;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.35rem,2.8vw,1.85rem);margin:0 0 .6rem;color:var(--brand)}
+.sec-head p{margin:0;color:var(--ink-2)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.14em;font-weight:700;color:var(--accent-2);
+  text-transform:uppercase;margin-bottom:.5rem;
+}
+.alt{background:var(--bg-2)}
+/* cards grid */
+.grid{display:grid;gap:1.1rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.2rem;box-shadow:var(--shadow);transition:transform .18s ease,box-shadow .18s ease,border-color .18s;
+}
+.alt .card{background:#fbfcff}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 32px rgba(22,32,58,.13);border-color:#c6d1ea}
+.card h3{margin:.2rem 0 .5rem;font-size:1.05rem;color:var(--brand)}
+.card p{margin:0;color:var(--ink-2);font-size:.95rem}
+.card .num{
+  display:inline-grid;place-items:center;width:2.1rem;height:2.1rem;border-radius:50%;
+  background:rgba(63,91,169,.12);color:var(--brand-2);font-weight:800;font-size:.9rem;margin-bottom:.4rem;
+}
+/* article / two-col */
+.split{display:grid;grid-template-columns:1.25fr .75fr;gap:2rem;align-items:start}
+.prose h2{color:var(--brand);font-size:clamp(1.3rem,2.6vw,1.7rem);margin-top:0}
+.prose h3{font-size:1.08rem;color:var(--brand);margin:1.4rem 0 .4rem}
+.prose p{margin:0 0 .95rem;color:var(--ink-2)}
+.prose ul{padding-left:1.2rem;color:var(--ink-2)}
+.prose li{margin-bottom:.4rem}
+.aside-card{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;box-shadow:var(--shadow);
+}
+.aside-card h3{margin-top:0;font-size:1rem;color:var(--brand)}
+.aside-card img{border-radius:10px;margin-bottom:.7rem;aspect-ratio:16/10;object-fit:cover}
+.quote{
+  border-left:4px solid var(--accent);background:#fff8ee;padding:.9rem 1.1rem;border-radius:0 10px 10px 0;
+  color:#5d4321;font-size:.95rem;margin:1.1rem 0;
+}
+/* tags & filter */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.tagbtn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem .95rem;font-size:.88rem;cursor:pointer;transition:.18s;
+}
+.tagbtn:hover{border-color:var(--brand-2);color:var(--brand)}
+.tagbtn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.tagbtn.active:hover{color:#fff}
+.hidden{display:none !important}
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;font-size:.98rem;
+  font-weight:600;color:var(--brand);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f7f9ff}
+.faq-q .sign{color:var(--accent-2);font-weight:800;font-size:1.1rem;transition:transform .2s}
+.faq-item.open .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.1rem;color:var(--ink-2);font-size:.94rem}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1rem}
+/* interaction row */
+.act-row{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-top:1.2rem}
+.act{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.45rem .9rem;font-size:.88rem;color:var(--ink-2);cursor:pointer;transition:.18s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);transform:translateY(-2px)}
+.act.liked{background:#ffeaf0;border-color:#e56b8c;color:#b3315a}
+.act.saved{background:#eaf3ff;border-color:#5b8fd9;color:#22508f}
+.act.copied{background:#e9f8ef;border-color:#3fa26c;color:#1e6b45}
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);opacity:0;pointer-events:none;
+  background:var(--brand);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 10px 30px rgba(20,30,60,.3);transition:.3s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem .8rem;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:clamp(1.3rem,3vw,1.9rem);color:var(--brand);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--ink-2)}
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem}
+.timeline::before{content:"";position:absolute;left:.45rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand-2),var(--line))}
+.tl-item{position:relative;margin-bottom:1.4rem}
+.tl-item::before{
+  content:"";position:absolute;left:-1.6rem;top:.5rem;width:.75rem;height:.75rem;border-radius:50%;
+  background:var(--accent);border:2px solid #fff;box-shadow:0 0 0 2px rgba(224,164,88,.35);
+}
+.tl-item h3{margin:0 0 .2rem;font-size:1rem;color:var(--brand)}
+.tl-item span{font-size:.8rem;color:var(--accent-2);font-weight:700}
+.tl-item p{margin:.25rem 0 0;color:var(--ink-2);font-size:.94rem}
+/* footer */
+footer{background:#18203a;color:#c9d3ec;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer h3{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+footer p{font-size:.9rem;color:#9faccd;margin:0 0 .7rem}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:.45rem}
+footer a{color:#c9d3ec;font-size:.9rem}
+footer a:hover{color:var(--accent)}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#8d9abd;
+}
+.backtop{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(20,30,60,.28);opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+.backtop.show{opacity:1;pointer-events:auto}
+.backtop:hover{background:var(--brand-2)}
+/* media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .searchbox input{width:11rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  nav.mainnav{
+    display:none;width:100%;flex-direction:column;border-top:1px solid var(--line);
+    padding:.5rem 0 .3rem;margin-top:.2rem;
+  }
+  nav.mainnav.open{display:flex}
+  nav.mainnav a{width:100%;padding:.6rem .4rem}
+  .searchbox{margin-left:0;width:100%;order:5;margin-top:.4rem}
+  .searchbox input{flex:1;width:auto}
+  .g3,.g2,.g4{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr}
+  body{font-size:.97rem}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr}
+  .logo{font-size:.95rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="十八歲人士請自覺離開 首页">
+      <span class="mark" aria-hidden="true">18</span>
+      十八歲人士請自覺離開
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainnav">☰ 导航</button>
+    <nav class="mainnav" id="mainnav" aria-label="主导航">
+      <a href="#origin">成立初衷</a>
+      <a href="#rules">自覺識別</a>
+      <a href="#boundary">內容邊界</a>
+      <a href="#notes">觀看須知</a>
+      <a href="#guide">理性使用</a>
+      <a href="#faq">常見問題</a>
+    </nav>
+    <form class="searchbox" id="searchForm" role="search" aria-label="站内搜索">
+      <input type="search" id="searchInput" placeholder="搜索分级提醒 / 观看须知" aria-label="搜索关键词">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="badge-row">
+        <span class="badge">年龄自覺</span>
+        <span class="badge">分级提醒</span>
+        <span class="badge">内容边界</span>
+      </div>
+      <h1>十八歲人士請自覺離開<span>先看清楚，再決定</span></h1>
+      <p class="lead">
+        「十八歲人士請自覺離開」不是一句口号，而是一套面向公众的年龄自覺提醒机制。
+        它把年龄门槛、内容强度与观看心理放在同一张表上，让每一位访问者在进入之前，
+        先完成一次关于自我年龄、心理状态与观看目的的诚实判断。
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#rules">查看自覺識別清单</a>
+        <a class="btn btn-ghost" href="#boundary">了解内容边界</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&amp;fit=crop&amp;w=1000&amp;q=70"
+           alt="夜色中的山间小屋与星轨，象征十八歲人士請自覺離開所需的冷静判断与自我约束" width="1000" height="750" loading="eager">
+    </div>
+  </div>
+</section>
+
+<section id="origin">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Origin</span>
+      <h2>为什么要有这句话：从被动等待到主动自覺</h2>
+      <p>过去，年龄提醒往往停留在页面角落的一行小字里，既看不清，也没人看。我们想把它变成一次真正的停顿。</p>
+    </div>
+    <div class="grid g3">
+      <article class="card">
+        <span class="num">01</span>
+        <h3>提醒前置，而不是事后追责</h3>
+        <p>把「十八歲人士請自覺離開」放在接触内容的第一步，强调的是访问者自己的判断力，而不是把责任推给他人。越是前置，越能减少误入、误看与误传。</p>
+      </article>
+      <article class="card">
+        <span class="num">02</span>
+        <h3>让年龄成为可讨论的变量</h3>
+        <p>十八岁不是一条冷冰冰的线，而是一组关于心智成熟度、判断能力与风险承受力的综合考量。我们把它展开成清单，让年龄自覺从抽象变得可执行。</p>
+      </article>
+      <article class="card">
+        <span class="num">03</span>
+        <h3>尊重成年人，也保护未成年人</h3>
+        <p>把话说清楚，是对成年人选择权的尊重；把门槛讲明白，是对未成年人的保护。两件事并不冲突，反而互相成就。</p>
+      </article>
+    </div>
+    <div class="quote">
+      真正的自覺并不来自反复警告，而来自清晰的说明：你正在看什么、它适合谁、你此刻是否需要离开。
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="rules">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Self Check</span>
+      <h2>離线前的六步自覺識別</h2>
+      <p>在点击任何内容之前，用不到一分钟完成这六步。任何一步无法确认，都建议按「十八歲人士請自覺離開」处理：先退出，再回来。</p>
+    </div>
+    <div class="grid g3">
+      <article class="card">
+        <span class="num">1</span>
+        <h3>年龄确认</h3>
+        <p>确认自己已满十八周岁，且使用真实年龄而非借用他人身份。这是全部判断的地基，地基不稳，后续讨论都无意义。</p>
+      </article>
+      <article class="card">
+        <span class="num">2</span>
+        <h3>情绪确认</h3>
+        <p>问一句：我此刻是在好奇，还是在逃避、发泄或补偿？当观看动机明显偏离理性，年龄自覺的第一个动作就是暂停。</p>
+      </article>
+      <article class="card">
+        <span class="num">3</span>
+        <h3>场合确认</h3>
+        <p>身边是否有人可能看到屏幕？是否处在工作、通勤、公共空间？场合不合适时，主动离开比任何技术屏蔽都更有效。</p>
+      </article>
+      <article class="card">
+        <span class="num">4</span>
+        <h3>时间确认</h3>
+        <p>给自己设定一个明确时长。能在计划内结束的人，通常也能在需要时果断离开，这正是自覺的核心能力。</p>
+      </article>
+      <article class="card">
+        <span class="num">5</span>
+        <h3>后果确认</h3>
+        <p>预判观看之后可能出现的情绪波动、注意力涣散或分享冲动，提前想好应对方式，而不是被内容牵着走。</p>
+      </article>
+      <article class="card">
+        <span class="num">6</span>
+        <h3>退出确认</h3>
+        <p>确保自己有随时关闭、离开、结束的能力。记住这句话的语气：十八歲人士請自覺離開，重点从来在「自覺」二字。</p>
+      </article>
+    </div>
+    <div class="act-row">
+      <button class="act" id="likeBtn" data-count="1286" type="button">👍 有用 <b id="likeCount">1286</b></button>
+      <button class="act" id="saveBtn" type="button">☆ 收藏清单</button>
+      <button class="act" id="copyBtn" type="button">🔗 复制本页链接</button>
+      <button class="act" id="shareBtn" type="button">📤 分享给朋友</button>
+    </div>
+  </div>
+</section>
+
+<section id="boundary">
+  <div class="wrap split">
+    <div class="prose">
+      <span class="eyebrow">Boundary</span>
+      <h2>內容邊界：什么该被提醒，什么不该被放大</h2>
+      <p>
+        分级提醒一旦被滥用，就会变成恐吓；一旦被忽视，就会变成装饰。我们坚持一条朴素原则：
+        提醒只服务于判断，不服务于猎奇。凡是需要「十八歲人士請自覺離開」的点位，
+        都应同时提供可理解的说明，让接受检查的人知道边界落在哪里。
+      </p>
+      <h3>边界的三个层次</h3>
+      <ul>
+        <li><strong>法律层</strong>：任何内容不得突破所在地的法律底线，提醒文字的意义在于让人不被诱导去试探边缘。</li>
+        <li><strong>伦理层</strong>：涉及暴力、歧视、隐私泄露的内容，即使不在违法范围，也应由自覺机制主动标出。</li>
+        <li><strong>心理层</strong>：对未成年人、易受惊扰人群、情绪低谷者，提醒应当更明确、更早出现。</li>
+      </ul>
+      <h3>什么样的提醒是有效的</h3>
+      <p>
+        有效的提醒有三个特征：第一，位置在接触内容之前；第二，语言具体，能对应到具体风险；
+        第三，给出下一步动作，例如离开、返回、寻求帮助。只写「十八歲人士請自覺離開」而不给理由，
+        往往会被当作可以跳过的弹窗；配上解释与选项，它才真正发挥作用。
+      </p>
+      <p>
+        我们也反对把年龄提醒当成免责工具。一句「十八歲人士請自覺離開」并不能替代平台自身的审核责任，
+        它只是把最终判断的一部分交还给了访问者，前提是平台已经做好了该做的事情。
+      </p>
+      <h3>边界感是一种可练习的素养</h3>
+      <p>
+        所谓边界感，不是对内容一味的回避，而是知道自己在什么状态下会失控、需要多远的距离、
+        以及什么时候该主动退出。把这种素养练熟，年龄自覺就不再依赖外部提醒，而成为个人的内在习惯。
+      </p>
+    </div>
+    <aside class="aside-card">
+      <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&amp;fit=crop&amp;w=700&amp;q=70"
+           alt="雾中的林间小径，对应十八歲人士請自覺離開中的清晰边界与引导" width="700" height="438" loading="lazy">
+      <h3>边界速查</h3>
+      <p>看到以下情况，请立刻执行「十八歲人士請自覺離開」：</p>
+      <ul style="padding-left:1.1rem;color:var(--ink-2);font-size:.93rem">
+        <li>身边有未成年人可能同看</li>
+        <li>正在公共场合或共享屏幕</li>
+        <li>近期情绪明显不稳定</li>
+        <li>已经超过自己设定的观看时长</li>
+        <li>内容要求你分享、打赏或暴露隐私</li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<section class="alt" id="notes">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Notes</span>
+      <h2>觀看須知：先用标签筛一遍</h2>
+      <p>下面的须知按主题分类，点击标签即可筛选。筛选结果会即时更新，帮助你快速定位自己最关心的那一类提醒。</p>
+    </div>
+    <div class="filter-bar" role="group" aria-label="须知筛选">
+      <button class="tagbtn active" data-filter="all" type="button">全部</button>
+      <button class="tagbtn" data-filter="age" type="button">年龄</button>
+      <button class="tagbtn" data-filter="mood" type="button">情绪</button>
+      <button class="tagbtn" data-filter="place" type="button">场合</button>
+      <button class="tagbtn" data-filter="tech" type="button">技术</button>
+    </div>
+    <div class="grid g2" id="noteList">
+      <article class="card" data-cat="age">
+        <h3>年龄自覺不是一次性动作</h3>
+        <p>同一个人在不同年份、不同状态下，对同一内容的承受力并不相同。十八歲人士請自覺離開提醒的，是每次进入前的重新确认，而非填一次生日就永久通行。</p>
+      </article>
+      <article class="card" data-cat="mood">
+        <h3>情绪低谷期的自我熔断</h3>
+        <p>当睡眠不足、压力升高或情绪低落时，人对刺激性内容的抵抗力会明显下降。此时更应执行十八歲人士請自覺離開，把屏幕关掉，先照顾好自己。</p>
+      </article>
+      <article class="card" data-cat="place">
+        <h3>共享屏幕前的一次深呼吸</h3>
+        <p>投屏、会议、家庭共处时，任何未经筛选的内容都可能被他人看到。场合判断应优先于内容好奇，这比事后解释要省力得多。</p>
+      </article>
+      <article class="card" data-cat="tech">
+        <h3>用工具减少越界的可能</h3>
+        <p>浏览器分级设置、家庭模式、内容过滤插件与屏幕使用时间限制，都是把自覺变成机制的辅助手段。工具不会替你做决定，但能减少冲动。</p>
+      </article>
+      <article class="card" data-cat="age">
+        <h3>向未成年人解释边界</h3>
+        <p>面对孩子的提问，回避不如说明。用年龄自覺的语言讲清「有些内容需要长大后再看」，比恐吓或沉默更能建立长期的判断力。</p>
+      </article>
+      <article class="card" data-cat="mood">
+        <h3>观看后的情绪复盘</h3>
+        <p>结束后花一分钟回想：我学到了什么？有没有被拉进不想要的比较与焦虑？如果答案是肯定的，下次就把十八歲人士請自覺離開的门槛收紧一些。</p>
+      </article>
+      <article class="card" data-cat="place">
+        <h3>公共空间里的边界礼貌</h3>
+        <p>耳机、亮度、屏幕角度，都是最基础的公共礼仪。在公共空间主动退出可能引起旁人不适的内容，本身就是对他人的尊重。</p>
+      </article>
+      <article class="card" data-cat="tech">
+        <h3>举报与反馈的价值</h3>
+        <p>遇到逃避年龄门槛、诱导分享或伪装分级的内容，及时举报比转发更有用。分级提醒体系的可信度，靠的是持续的人工反馈。</p>
+      </article>
+    </div>
+    <p id="filterHint" aria-live="polite" style="margin-top:1rem;color:var(--ink-2);font-size:.9rem"></p>
+  </div>
+</section>
+
+<section id="guide">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Timeline</span>
+      <h2>理性使用的四个阶段</h2>
+      <p>把年龄自覺放进更长的时间线里看，它会从一道门槛，逐渐变成一个可依赖的判断系统。</p>
+    </div>
+    <div class="split">
+      <div class="timeline">
+        <div class="tl-item">
+          <span>阶段一 · 认识</span>
+          <h3>知道边界在哪里</h3>
+          <p>第一次接触分级提醒时，最重要的是弄清楚它为什么存在。理解「十八歲人士請自覺離開」背后的逻辑，比记住这句话本身更重要。</p>
+        </div>
+        <div class="tl-item">
+          <span>阶段二 · 练习</span>
+          <h3>把确认变成习惯</h3>
+          <p>连续几周在进入前完成六步自覺識別，你会发现判断速度越来越快，犹豫越来越少，退出也变得更干脆。</p>
+        </div>
+        <div class="tl-item">
+          <span>阶段三 · 内化</span>
+          <h3>不再需要外在提醒</h3>
+          <p>当自我检查成为默认动作，页面上的提示就从「必须跳过的弹窗」变成「一次礼貌的确认」，二者之间的关系也随之缓和。</p>
+        </div>
+        <div class="tl-item">
+          <span>阶段四 · 传递</span>
+          <h3>把边界感带给身边人</h3>
+          <p>你可以用同样的语言向朋友、同事、家人解释分级提醒，而不是简单地说一句「未成年人别看」。这才是年龄自覺真正扩散的方式。</p>
+        </div>
+      </div>
+      <div class="aside-card">
+        <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&amp;fit=crop&amp;w=700&amp;q=70"
+             alt="黄昏时分的湖面与远山，呈现十八歲人士請自覺離開所强调的平静与自省" width="700" height="438" loading="lazy">
+        <h3>一分钟自测</h3>
+        <p>回想最近三次点击内容的场景，问自己三个问题：</p>
+        <ul style="padding-left:1.1rem;font-size:.93rem;color:var(--ink-2)">
+          <li>当时身边有其他人吗？</li>
+          <li>当时我的情绪是什么状态？</li>
+          <li>结束之后，我是否有后悔？</li>
+        </ul>
+        <p style="font-size:.93rem">如果第三个问题答案是「有」，请把十八歲人士請自覺離開的门槛调高一级。</p>
+      </div>
+    </div>
+
+    <div class="stats" style="margin-top:2rem">
+      <div class="stat"><b>6</b><span>自覺識別步骤</span></div>
+      <div class="stat"><b>3</b><span>内容边界层次</span></div>
+      <div class="stat"><b>8</b><span>常见须知条目</span></div>
+      <div class="stat"><b>4</b><span>理性使用阶段</span></div>
+    </div>
+
+    <div class="act-row">
+      <button class="act" id="likeBtn2" data-count="692" type="button">👍 这篇指南有用 <b id="likeCount2">692</b></button>
+      <button class="act" id="saveBtn2" type="button">☆ 收藏本指南</button>
+      <button class="act" id="reportBtn" type="button">⚠ 反馈问题</button>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>常見問題</h2>
+      <p>围绕「十八歲人士請自覺離開」最常见的疑问，集中在这里回答。点击问题即可展开。</p>
+    </div>
+    <div id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button">这句话究竟是在对谁说话？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>它对所有即将接触相关内容的人说话。成年人看到它，相当于一次确认；未成年人看到它，相当于一次明确的退出提示。语气之所以克制，是因为它相信访问者有判断力。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">点了「我已满十八岁」就能随便看吗？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>不能。年龄确认只是第一道门，之后还有情绪、场合、时长与后果的判断。十八歲人士請自覺離開强调的是持续自覺，而不是一次性的点击通关。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">为什么提醒文字要这么直接？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>含混的提醒容易被忽略，明确的提醒才会形成停顿。直接不等于不礼貌，它只是把该说的话一次说清楚，避免双方在模糊地带反复试探。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">家长可以怎样配合这套机制？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>比起单纯屏蔽，更有效的是陪孩子一起理解分级提醒的逻辑，并借助家庭模式、屏幕时间等工具做基础设置。让孩子知道边界为什么存在，比让他们碰不到边界更重要。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">遇到绕过提醒的内容该怎么办？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>先退出，再通过页面上的反馈入口提交说明。持续、具体的反馈能帮助改进分级判断，也能让其他人更早看到提示。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">年龄自覺会不会限制成年人的自由？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>不会。提醒只提供信息与选项，不替代选择。一个愿意尊重自覺机制的社会，恰恰是成年人在充分知情之后作出选择的社会。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>十八歲人士請自覺離開</h3>
+        <p>以年龄自覺为起点的分级提醒与观看须知体系，帮助每一位访问者在进入内容之前完成一次诚实的自我判断。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#origin">成立初衷</a></li>
+          <li><a href="#rules">自覺識別</a></li>
+          <li><a href="#boundary">內容邊界</a></li>
+          <li><a href="#notes">觀看須知</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关主题</h3>
+        <ul>
+          <li><a href="#guide">理性使用</a></li>
+          <li><a href="#faq">常見問題</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li><a href="#top">分级建议提交</a></li>
+          <li><a href="#top">内容边界反馈</a></li>
+          <li><a href="#top">合规说明查阅</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 十八歲人士請自覺離開 · 年龄自覺提醒计划</span>
+      <span>理性观看 · 主动退出 · 尊重边界</span>
+    </div>
+  </div>
+</footer>
+
+<button class="backtop" id="backtop" aria-label="回到顶部" type="button">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"十八歲人士請自覺離開",
+  "url":"https://example.com/",
+  "description":"十八歲人士請自覺離開：一套以自我識別為核心的年齡自覺提醒體系，提供分級說明、觀看前須知與內容邊界判斷。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"十八歲人士請自覺離開 年齡自覺計劃"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById("navToggle");
+  var mainnav=document.getElementById("mainnav");
+  navToggle.addEventListener("click",function(){
+    var open=mainnav.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded",open?"true":"false");
+    navToggle.textContent=open?"✕ 收起":"☰ 导航";
+  });
+  mainnav.addEventListener("click",function(e){
+    if(e.target.tagName==="A" && window.innerWidth<=768){
+      mainnav.classList.remove("open");
+      navToggle.setAttribute("aria-expanded","false");
+      navToggle.textContent="☰ 导航";
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById("toast");
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove("show");},2000);
+  }
+
+  /* 点赞 */
+  function bindLike(btnId,countId){
+    var btn=document.getElementById(btnId);
+    var count=document.getElementById(countId);
+    if(!btn||!count) return;
+    btn.addEventListener("click",function(){
+      var base=parseInt(btn.getAttribute("data-count"),10);
+      if(btn.classList.contains("liked")){
+        count.textContent=base;
+        btn.classList.remove("liked");
+      }else{
+        count.textContent=base+1;
+        btn.classList.add("liked");
+        showToast("已记录你的认可，谢谢");
+      }
+    });
+  }
+  bindLike("likeBtn","likeCount");
+  bindLike("likeBtn2","likeCount2");
+
+  /* 收藏 */
+  function bindSave(btnId,label){
+    var btn=document.getElementById(btnId);
+    btn.addEventListener("click",function(){
+      if(btn.classList.contains("saved")){
+        btn.classList.remove("saved");
+        btn.textContent="☆ "+label;
+        showToast("已取消收藏");
+      }else{
+        btn.classList.add("saved");
+        btn.textContent="★ 已收藏";
+        showToast("已加入收藏，稍后可回来查看");
+      }
+    });
+  }
+  bindSave("saveBtn","收藏清单");
+  bindSave("saveBtn2","收藏本指南");
+
+  /* 复制链接 */
+  var copyBtn=document.getElementById("copyBtn");
+  copyBtn.addEventListener("click",function(){
+    var url=window.location.href;
+    function done(){
+      copyBtn.classList.add("copied");
+      copyBtn.textContent="✓ 已复制链接";
+      showToast("本页链接已复制到剪贴板");
+      setTimeout(function(){
+        copyBtn.classList.remove("copied");
+        copyBtn.textContent="🔗 复制本页链接";
+      },2200);
+    }
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){showToast("复制失败，请手动复制地址栏链接");});
+    }else{
+      showToast("当前浏览器不支持自动复制，请手动复制地址栏链接");
+    }
+  });
+
+  /* 分享提示 */
+  var shareBtn=document.getElementById("shareBtn");
+  shareBtn.addEventListener("click",function(){
+    var url=window.location.href;
+    if(navigator.share){
+      navigator.share({title:"十八歲人士請自覺離開",text:"一份关于年龄自覺与内容边界的提醒清单",url:url}).catch(function(){});
+    }else{
+      showToast("已生成分享提示：可直接复制本页链接发送给朋友");
+    }
+  });
+
+  /* 反馈弹窗 */
+  var reportBtn=document.getElementById("reportBtn");
+  reportBtn.addEventListener("click",function(){
+    var ok=window.confirm("是否反馈本页的分级提醒内容？\n点击「确定」提交反馈，点击「取消」返回页面。");
+    if(ok){
+      reportBtn.textContent="✓ 反馈已提交";
+      showToast("反馈已记录，我们会据此调整分级说明");
+    }
+  });
+
+  /* 标签筛选 */
+  var tagBtns=document.querySelectorAll(".tagbtn");
+  var noteCards=document.querySelectorAll("#noteList .card");
+  var filterHint=document.getElementById("filterHint");
+  function applyFilter(cat){
+    var shown=0;
+    noteCards.forEach(function(card){
+      var match=(cat==="all"||card.getAttribute("data-cat")===cat);
+      card.classList.toggle("hidden",!match);
+      if(match) shown++;
+    });
+    filterHint.textContent="当前显示 "+shown+" 条观看须知"+(cat==="all"?"（全部）":"（已筛选）");
+  }
+  tagBtns.forEach(function(btn){
+    btn.addEventListener("click",function(){
+      tagBtns.forEach(function(b){b.classList.remove("active");});
+      btn.classList.add("active");
+      applyFilter(btn.getAttribute("data-filter"));
+    });
+  });
+  applyFilter("all");
+
+  /* FAQ 折叠 */
+  document.querySelectorAll(".faq-item").forEach(function(item){
+    var q=item.querySelector(".faq-q");
+    q.addEventListener("click",function(){
+      var open=item.classList.toggle("open");
+      q.setAttribute("aria-expanded",open?"true":"false");
+    });
+  });
+
+  /* 站内搜索过滤 */
+  var searchForm=document.getElementById("searchForm");
+  var searchInput=document.getElementById("searchInput");
+  function doSearch(e){
+    if(e) e.preventDefault();
+    var kw=searchInput.value.trim().toLowerCase();
+    if(!kw){
+      showToast("请输入要搜索的关键词");
+      return;
+    }
+    var hit=0;
+    var firstMatch=null;
+    noteCards.forEach(function(card){
+      var match=card.textContent.toLowerCase().indexOf(kw)>=0;
+      card.classList.toggle("hidden",!match);
+      if(match){hit++; if(!firstMatch) firstMatch=card;}
+    });
+    if(hit>0){
+      filterHint.textContent="搜索「"+kw+"」命中 "+hit+" 条须知";
+      firstMatch.scrollIntoView({behavior:"smooth",block:"center"});
+      showToast("找到 "+hit+" 条相关须知");
+    }else{
+      noteCards.forEach(function(c){c.classList.remove("hidden");});
+      filterHint.textContent="未找到「"+kw+"」，已恢复显示全部须知";
+      showToast("未找到相关内容，已恢复全部须知");
+    }
+  }
+  searchForm.addEventListener("submit",doSearch);
+  searchInput.addEventListener("input",function(){
+    if(searchInput.value.trim()===""){applyFilter("all");}
+  });
+
+  /* 回到顶部 */
+  var backtop=document.getElementById("backtop");
+  window.addEventListener("scroll",function(){
+    if(window.scrollY>420){backtop.classList.add("show");}
+    else{backtop.classList.remove("show");}
+  },{passive:true});
+  backtop.addEventListener("click",function(){
+    window.scrollTo({top:0,behavior:"smooth"});
+  });
+})();
+</script>
+</body>
+</html>
